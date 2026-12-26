@@ -4,3 +4,13 @@ Construção Semi-automática de Mashup de Dados Ligados suportado por LLMs e Vi
 
 
 https://www.oxfordsemantic.tech/rdfox
+
+
+# Backed
+
+```python -m venv .venv```
+
+```.venv\Script\activate```
+
+```pip install ag-ui-crewai```
+

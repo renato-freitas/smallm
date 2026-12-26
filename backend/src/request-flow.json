@@ -1,0 +1,141 @@
+{
+  "threadId": "thread-1",
+  "runId": "run-1",
+  "protocolVersion": "string",
+  "parentRunId": "string",
+  "state": {},
+  "messages": [
+    {
+      "subagentRunId": "string",
+      "id": "msg-1",
+      "role": "user",
+      "name": "string",
+      "encryptedValue": "string",
+      "metadata": {
+        "additionalProp1": {}
+      },
+      "content": "Produtos vendidos em Fortaleza",
+      "additionalProp1": {}
+    },
+    {
+      "subagentRunId": "string",
+      "id": "string",
+      "role": "system",
+      "name": "string",
+      "encryptedValue": "string",
+      "metadata": {
+        "additionalProp1": {}
+      },
+      "content": "string",
+      "additionalProp1": {}
+    },
+    {
+      "subagentRunId": "string",
+      "id": "string",
+      "role": "assistant",
+      "name": "string",
+      "encryptedValue": "string",
+      "metadata": {
+        "additionalProp1": {}
+      },
+      "content": "string",
+      "toolCalls": [
+        {
+          "id": "string",
+          "type": "function",
+          "function": {
+            "name": "string",
+            "arguments": "string",
+            "additionalProp1": {}
+          },
+          "encryptedValue": "string",
+          "metadata": {
+            "additionalProp1": {}
+          },
+          "additionalProp1": {}
+        }
+      ],
+      "additionalProp1": {}
+    },
+    {
+      "subagentRunId": "string",
+      "id": "string",
+      "role": "user",
+      "name": "string",
+      "encryptedValue": "string",
+      "metadata": {
+        "additionalProp1": {}
+      },
+      "content": "string",
+      "additionalProp1": {}
+    },
+    {
+      "subagentRunId": "string",
+      "id": "string",
+      "role": "tool",
+      "content": "string",
+      "toolCallId": "string",
+      "error": "string",
+      "encryptedValue": "string",
+      "metadata": {
+        "additionalProp1": {}
+      },
+      "additionalProp1": {}
+    },
+    {
+      "subagentRunId": "string",
+      "id": "string",
+      "role": "activity",
+      "activityType": "string",
+      "content": {
+        "additionalProp1": {}
+      },
+      "metadata": {
+        "additionalProp1": {}
+      },
+      "additionalProp1": {}
+    },
+    {
+      "subagentRunId": "string",
+      "id": "string",
+      "role": "reasoning",
+      "content": "string",
+      "encryptedValue": "string",
+      "metadata": {
+        "additionalProp1": {}
+      },
+      "additionalProp1": {}
+    }
+  ],
+  "tools": [
+    {
+      "name": "string",
+      "description": "string",
+      "parameters": "string",
+      "metadata": {
+        "additionalProp1": {}
+      },
+      "additionalProp1": {}
+    }
+  ],
+  "context": [
+    {
+      "description": "string",
+      "value": "string",
+      "additionalProp1": {}
+    }
+  ],
+  "forwardedProps": "string",
+  "resume": [
+    {
+      "interruptId": "string",
+      "status": "resolved",
+      "payload": "string",
+      "metadata": {
+        "additionalProp1": {}
+      },
+      "additionalProp1": {}
+    }
+  ],
+  "additionalProp1": {}
+}

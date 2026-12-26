@@ -36,7 +36,8 @@ Namespaces to use:
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#>
 """,
    expected_output="A valid RDF/OWL ontology in Turtle format.",
-   agent=ontology_agent
+   agent=ontology_agent,
+   human_input=True
 )
 
 

@@ -3,7 +3,7 @@ from agents import ontology_agent, ner_agent, dataset_query_agent
 from task import ontology_task, ner_task, dataset_query_task
 
 ####################################################
-################## PUBLISING TEAM ##################
+############### PUBLISING MASHUP TEAM ##############
 ####################################################
 mashup_team = Crew(
 	agents=[
@@ -13,9 +13,6 @@ mashup_team = Crew(
    tasks=[
       ontology_task
    ],
-   verbose=True,
-	process='sequential'
+	process='sequential',
+   verbose=True
 )
-
-
-

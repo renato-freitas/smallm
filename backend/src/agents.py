@@ -1,6 +1,6 @@
 from crewai import Agent
 from tools import execute_sparql
-from llms import llama3_groq
+from llms import llama3_groq, gpt_6_luna_openai
 
 
 ####################################################
@@ -9,7 +9,7 @@ from llms import llama3_groq
 
 
 # 0 - Funcional
-# Crie um agente CrewAI que analisa um texto em linguage natural e extrai ou gera uma ontologia RDF/OWL. 
+# Crie um agente CrewAI que analisa um texto em linguagem natural e extrai ou gera uma ontologia RDF/OWL. 
 # Essa ontologia deve ter classes, propriedades e relacionamentos.
 ontology_agent = Agent(
    role="Ontology Engineering Agent",
@@ -23,12 +23,12 @@ ontology_agent = Agent(
       "You convert unstructured text into formal ontologies "
       "using best practices."
    ),
-   llm=llama3_groq,
+   llm=gpt_6_luna_openai,
    verbose=True
 )
 
 
-# 1 - Dado que a especificação de um visão exportada contam com um ontologia RDF/OWL,
+# 1 - Dado que a especificação de um visão exportada contam com uma ontologia RDF/OWL,
 # Crie um agent CrewAI para recuperar visões exportadas cujas classes correspondem 
 # as classes de saída do agente 'ontology_agent'.
 # Recuperar as visões exportadas que tem na sua ontologia as classe do passo 0.

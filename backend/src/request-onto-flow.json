@@ -1,0 +1,15 @@
+{
+  "threadId": "thread-1",
+  "runId": "run-1",
+  "state": {},
+  "messages": [
+    {
+      "id": "msg-1",
+      "role": "user",
+      "content": "Produtos vendidos em Fortaleza."
+    }
+  ],
+  "tools": [],
+  "context": [],
+  "forwardedProps": {}
+}
